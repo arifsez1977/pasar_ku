@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature","properties": {"name": "Pasar Anyar"},"geometry": {"type": "Point","coordinates": [106.801, -6.597]}},
+    {"type": "Feature","properties": {"name": "Pasar Sukasari"},"geometry": {"type": "Point","coordinates": [106.789, -6.595]}},
+    {"type": "Feature","properties": {"name": "Pasar Merdeka"},"geometry": {"type": "Point","coordinates": [106.805, -6.602]}},
+    {"type": "Feature","properties": {"name": "Pasar Gunung Batu"},"geometry": {"type": "Point","coordinates": [106.780, -6.590]}}
+  ]
+}

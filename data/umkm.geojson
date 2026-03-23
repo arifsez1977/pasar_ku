@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature","properties": {"name": "UMKM 1"},"geometry": {"type": "Point","coordinates": [106.802, -6.597]}},
+    {"type": "Feature","properties": {"name": "UMKM 2"},"geometry": {"type": "Point","coordinates": [106.800, -6.596]}},
+    {"type": "Feature","properties": {"name": "UMKM 3"},"geometry": {"type": "Point","coordinates": [106.799, -6.598]}}
+  ]
+}
